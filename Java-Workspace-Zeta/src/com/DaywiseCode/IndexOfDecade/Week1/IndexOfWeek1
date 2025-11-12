@@ -1,0 +1,52 @@
+1 -Day 1 :
+   Java Basics
+   Data Types
+   Operators
+   If/Else and Loops
+
+2 -Day 2 :
+   OOP Basics
+   Classes and Objects
+   Constructors
+   Inheritance (Single, Multi, Hierarchical)
+   Polymorphism (Overloading and Overriding)
+   Access Specifiers
+   Access Modifiers
+   Method Signature
+   equals() and hashCode()
+   Abstract Classes
+
+3 -Day 3 :
+   Abstraction and Interfaces
+   Method Overriding
+   Multithreading Basics
+   Thread Lifecycle
+   Creating Threads
+   start() and run()
+   join()
+   Synchronization
+   Thread Safety
+
+4 -Day 4 :
+   Advanced Multithreading
+   wait(), notify(), notifyAll()
+   Deadlock Avoidance
+   Thread Priorities
+   Lambda Expressions and Functional Interfaces
+   Concurrency vs Multithreading
+   Future and Callable Interfaces
+   Fork/Join Framework
+   Assignments and Projects
+
+5 - Day 5 :
+    Collection Framework
+    List
+    ArrayList
+    LinkedList
+    Vector
+    Set
+    HashSet
+    Linked Hashset
+    TreeSet
+    Comparator
+    CompareTo

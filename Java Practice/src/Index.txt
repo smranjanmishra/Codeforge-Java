@@ -1,0 +1,45 @@
+Topics Index
+
+
+—Day 1 (22nd September 2025): Java Fundamentals + Data Types + Operators + Control Structures (Conditionals & Loops)
+                                + Memory Model ++ Basic Banking Programs
+
+—Day 2 (23rd September 2025): OOP Concepts + Classes & Objects + Constructors + Inheritance (Single, Multilevel, Hierarchical)
+                                        + Polymorphism (Method Overloading & Overriding) + Access Specifiers + Access Modifiers + Method Signature + equals() & hashCode() + Abstract Classes + Arrays + Strings
+
+—Day 3 (24th September 2025): Abstraction + Interfaces + Method Overriding + Multithreading (Thread lifecycle, creating threads,
+        start & run, join, synchronization, inter-thread communication, thread safety
+
+— Day 4 (25th September 2025): Multithreading + Synchronization (wait(), notify(), notifyAll())
+        + Thread Safety + Deadlock Avoidance + Thread Priorities (MIN, NORM, MAX) + isAlive() method + Lambda Expressions (functional interface, anonymous functions, syntax & examples) + Concurrency (difference from multithreading, advantages, CPU utilization)
+        + Executor Framework (Executor, ExecutorService, ScheduledExecutorService) + Thread Pools (Fixed, Cached, Single, Scheduled)
+        + Future Interface (get, cancel, isDone, isCancelled) + Callable Interface (return values, checked exceptions) + Fork/Join Framework (divide & conquer, RecursiveTask, RecursiveAction, parallel execution))
+
+— Day 5 (26th September 2025): Arrays of User-Defined Objects (initialization with constructors,
+        modification with setters, accessing via getters, toString() override) + Collections Framework (high-performance APIs, resizable, unified architecture) + Ordered Collections (Lists: ArrayList, LinkedList)
+        + Unordered Collections (Sets: HashSet, LinkedHashSet) + Sorted Collections (TreeSet, natural ordering, comparators) + Thread-safe Collections (Vector) + Iteration (while loop with Iterator, for-each loop)
+        + hashCode() and equals() contract for avoiding duplicates + Maps (key-value pairs, keys as Set, values as List, HashMap, TreeMap) + Sorting Collections (Comparable and Comparator, natural vs custom ordering) + Utility Classes (Collections.sort, Arrays.sort, Date, SimpleDateFormat, StringTokenizer)
+
+- Day 6 (29th September 2025): KeySet Objects using User-Defined Objects + TreeSet (Sorted Collections, No Duplicates)
+                        + Maps (Key-Value Pairs, HashMap, LinkedHashMap, TreeMap, null key/value handling, keySet iteration) + Employee Objects in HashMap (CRUD operations, iteration using keySet & Iterator)
+                        + Concurrency Utilities (Semaphore – ATM & LockerRoom apps, ReentrantLock – controlled withdrawals, CountDownLatch – cashier transactions, Volatile keyword – visibility across threads)
+                        + Lambda Expressions (functional programming, anonymous functions, syntax, functional interfaces, @FunctionalInterface annotation, banking analogy demos) + Functional Interface (default methods, static methods,
+                        type safety, reusability) + Method References (static, instance, constructor references) + Collections with Lambda (forEach, stream().filter, map, sorted) + Stream API (filter, map, reduce, sorting, traversal, bulk processing, banking demos)
+
+- Day 7 (30th September 2025): Day 7 = Functional Interfaces (basis for Lambda, SAM, @FunctionalInterface, thread safety, reusability, functional programming) + Default Methods (backward compatibility, reusable,
+common behavior, Iterable.forEach demo, banking receipts with logging) + Static Methods in Functional Interfaces (utility/helper methods, validation, cohesive API design, logging with square-braced messages) + Method References
+(ClassName::staticMethod, objectRef::instanceMethod, ClassName::new constructor reference) + Stream API (sequences, filter, map, reduce, forEach, pipeline: List → Stream → filter → map → display, banking demos)
++ java.util.function Package (core FIs: Predicate, Consumer, Supplier, Function) + Predicate (conditional checks, modular logic, composable with and/or/negate, balance & account type checks) + Consumer (side-effects: logging, printing,
+ notifications, updating state, forEach with andThen) + Supplier (no input, returns value, lazy init, account number generator, Stream.generate for multiple accounts) + Function Composition (andThen, compose, chaining transformations, fee → interest → tax in banking)
+ + Higher-Order Functions (functions as args/returns, dynamic behavior, HOF banking demos)
+
+- Day 8 (1st October 2025): Function Composition (chaining transformations using andThen,
+            compose, pipeline fee → interest → reward in banking apps) + Higher-Order Functions (functions as arguments/return values,
+            dynamic behavior, lambdas + functional interfaces, BankAccount update operations) + Debugging (errors ≠ exceptions, System.in.read() returns Unicode int, bug identification,
+            debugging is performance aid, breakpoints, stackTrace analysis) + Logging (Logger API over print statements, levels: info, warning, severe, logging in catch blocks for continuity,
+            transaction failure with generated IDs, logger-based banking apps) + Synchronization (synchronized keyword, object lock requirement, avoiding deadlocks with multiple resources, demo of deadlock with two accounts) +
+             Memory Leaks (objects still referenced, e.g., static collections, caching without eviction, Scanner/File not closed, simulated leaks with infinite loops) + Garbage Collector (daemon thread, orphan object cleanup, catastrophic OutOfMemoryError handling) + Java VisualVM (monitoring heap, threads, GC, CPU; Overview, Monitor, Threads, Sampler vs Profiler; use Heap Dump for memory leaks, breakpoints for debugging updates, banking examples) + Debugging Best Practices (logger usage, reproducible errors, thread safety, resource cleanup, custom exceptions, test simulations with JUnit)
+
+- Day 9 (3rd September 2025): Unit Testing (JUnit Framework & Maven Integration) + V-Model Testing Process (Unit → Integration → System → Acceptance) + Test-Driven Development (TDD – Red → Green → Refactor) + JUnit 5 Annotations (@Test, @BeforeEach, @AfterEach, @BeforeAll, @AfterAll, @Disabled, @DisplayName, @Nested, @Tag) + Assertions (assertEquals, assertThrows, assertTrue, assertFalse, assertNull, assertNotNull) + Maven (Project Build Automation + Dependencies) + Test Lifecycle (Setup & Teardown Methods) + Edge Testing (Boundary Values & Invalid Inputs) + Banking Domain JUnit Testing (BankAccount, Customer, Product, Calculator) + Best Practices (Use Loggers, Meaningful Assertions, Isolated Unit Tests)
+
+- Day 10 (6th September 2025):
